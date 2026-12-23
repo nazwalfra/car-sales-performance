@@ -41,12 +41,13 @@ Melihat perkembangan revenue serta distribusi penjualan berdasarkan brand, deale
 - **Puncak penjualan:** Desember 2023 dengan revenue $54,28 juta.
 - **Brand:** Chevrolet tertinggi dalam unit (1.819) dan revenue ($47,66 juta), disusul Ford dalam revenue ($47,23 juta).
 - **Region:** Austin teratas dengan 4.135 unit.
-- **Dealer:** Progressive Shippers Cooperative Association No (1.318 unit), disusul Rabun Used Car Sales (1.313 unit).
+- **Dealer:** di antara dealer yang ditampilkan pada dashboard, Star Enterprises Inc dan Tri-State Mack Inc tertinggi (masing-masing 1.249 unit).
 - **Gender:** 78,6% transaksi dilakukan pelanggan laki-laki, sehingga selisih per brand perlu dibaca dengan konteks ini.
 - **Warna:** Pale White 47,08%, Black 32,87%, Red 20,05%.
 
 ## Keterbatasan
 
+- Grafik dealer memilih 5 dealer berdasarkan urutan nama, bukan jumlah penjualan. Dealer dengan penjualan tertinggi di dataset adalah Progressive Shippers Cooperative Association No (1.318 unit).
 - Tidak ada data biaya, sehingga profit tidak dapat dihitung.
 - Data gender menunjukkan jumlah transaksi, bukan preferensi atau alasan membeli.
 - Data warna menunjukkan mobil yang terjual, bukan stok atau permintaan.

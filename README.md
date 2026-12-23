@@ -2,7 +2,7 @@
 
 Dashboard Power BI untuk menganalisis performa penjualan mobil periode Januari 2022 sampai Desember 2023.
 
-![Tampilan dashboard](dashboard.pdf)
+![Tampilan dashboard](dashboard.jpg)
 
 ## Tujuan
 
